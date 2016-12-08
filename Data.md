@@ -66,9 +66,19 @@ Prints the current time in seconds to the serial console with a trailing newline
 ###startBluetooth
 void Data.startBluetooth()
 
-Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).
+Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopBluetooth) after all data for a single trial has been collected.
 
 ###stopBluetooth
 void Data.stopBluetooth()
 
-Signals a bluetooth receiver to stop collecting data.
+Signals a bluetooth receiver to stop collecting data.  This function must be called after all data for a single trial has been collected.
+
+###debugBluetooth
+void Data.debugBluetooth(String <i>str</i>)
+
+Sends a debug message which will be printed by a bluetooth receiver.  This message is not recorded as data.  
+
+###beginSD
+void Data.beginSD(int <i>pin</i>)
+
+Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendSD).  The SD connection does not need to be stopped.
