@@ -8,8 +8,8 @@
 * [Data.currentTime](#Data.currentTime) - get the current time of the program's internal timer.
 
 ###Data.print
-void Data.print()
-void Data.print(String str)
+- void Data.print()
+- void Data.print(String str)
 void Data.print(int x)
 void Data.print(float x, int dec)
 
