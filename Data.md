@@ -66,4 +66,9 @@ Prints the current time in seconds to the serial console with a trailing newline
 ###startBluetooth
 void Data.startBluetooth()
 
-Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth]
+Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).
+
+###stopBluetooth
+void Data.stopBluetooth()
+
+Signals a bluetooth receiver to stop collecting data.
