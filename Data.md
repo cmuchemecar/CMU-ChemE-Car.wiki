@@ -7,11 +7,11 @@
 * [Data.beginTimer](#beginTimer) - begin the program's internal timer.
 * [Data.currentTime](#currentTime) - get the current time of the program's internal timer.
 * [Data.timePrint](#timePrint) - print the current time to serial.
-* [Data.timePrintln] (#timePrintln) - print the current time to serial with a trailing newline.
-* [Data.startBluetooth] (#startBluetooth) - signal a bluetooth receiver to start recording data.
-* [Data.stopBluetooth] (#stopBluetooth) - signal a bluetooth receiver to stop recording data.
-* [Data.debugBluetooth] (#debugBluetooth) - send a debug message to be displayed by a bluetooth receiver.
-* [Data.beginSD] (#beginSD) - signal a connected SD card to begin recording data.
+* [Data.timePrintln](#timePrintln) - print the current time to serial with a trailing newline.
+* [Data.startBluetooth](#startBluetooth) - signal a bluetooth receiver to start recording data.
+* [Data.stopBluetooth](#stopBluetooth) - signal a bluetooth receiver to stop recording data.
+* [Data.debugBluetooth](#debugBluetooth) - send a debug message to be displayed by a bluetooth receiver.
+* [Data.beginSD](#beginSD) - signal a connected SD card to begin recording data.
 
 ##Utility Functions
 * [Data.floatToString](#floatToString) - convert a float to a string.
