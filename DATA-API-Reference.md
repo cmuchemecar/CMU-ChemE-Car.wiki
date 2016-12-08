@@ -2,7 +2,7 @@
 
 * [Data.print](#Data.print) - print to serial console.
 * [Data.println](#Data.println) - print to serial console with a trailing newline.
-* [Data.freeze](#Data.freeze) - freeze the program until reset.
+* [Data.freeze](#freeze) - freeze the program until reset.
 * [Data.beginSerial](#Data.beginSerial) - make the serial console available for i/o.
 * [Data.beginTimer](#Data.beginTimer) - begin the program's internal timer.
 * [Data.currentTime](#Data.currentTime) - get the current time of the program's internal timer.
@@ -23,7 +23,7 @@ Prints the supplied String, int, or float to the serial console.  If the value i
 
 Prints the supplied String, int, or float to the serial console with a trailing newline.  If the value is a float, a decimal precision <i>dec</i> must be supplied.  The default value for <i>dec</i> is 3.
 
-###Data.freeze
+###freeze
 void Data.freeze()
 
 Freezes the program indefinitely.  The program will not rerun until the Arduino is reset.
