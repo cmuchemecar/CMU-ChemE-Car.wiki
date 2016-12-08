@@ -3,18 +3,18 @@
 * [Data.print](#print) - print to serial console.
 * [Data.println](#println) - print to serial console with a trailing newline.
 * [Data.freeze](#freeze) - freeze the program until reset.
-* [Data.beginSerial](#beginSerial) - make the serial console available for i/o.
-* [Data.beginTimer](#beginTimer) - begin the program's internal timer.
-* [Data.currentTime](#currentTime) - get the current time of the program's internal timer.
-* [Data.timePrint](#timePrint) - print the current time to serial.
-* [Data.timePrintln](#timePrintln) - print the current time to serial with a trailing newline.
+* [Data.beginSerial](#beginserial) - make the serial console available for i/o.
+* [Data.beginTimer](#begintimer) - begin the program's internal timer.
+* [Data.currentTime](#currenttime) - get the current time of the program's internal timer.
+* [Data.timePrint](#timeprint) - print the current time to serial.
+* [Data.timePrintln](#timeprintln) - print the current time to serial with a trailing newline.
 * [Data.startBluetooth](#startbluetooth) - signal a bluetooth receiver to start recording data.
-* [Data.stopBluetooth](#stopBluetooth) - signal a bluetooth receiver to stop recording data.
-* [Data.debugBluetooth](#debugBluetooth) - send a debug message to be displayed by a bluetooth receiver.
-* [Data.beginSD](#beginSD) - signal a connected SD card to begin recording data.
+* [Data.stopBluetooth](#stopbluetooth) - signal a bluetooth receiver to stop recording data.
+* [Data.debugBluetooth](#debugbluetooth) - send a debug message to be displayed by a bluetooth receiver.
+* [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
 ##Utility Functions
-* [Data.floatToString](#floatToString) - convert a float to a string.
+* [Data.floatToString](#floattostring) - convert a float to a string.
 
 ###print
 * void Data.print()
@@ -66,7 +66,7 @@ Prints the current time in seconds to the serial console with a trailing newline
 ###startBluetooth
 void Data.startBluetooth()
 
-Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopBluetooth) after all data for a single trial has been collected.
+Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
 
 ###stopBluetooth
 void Data.stopBluetooth()
@@ -81,4 +81,4 @@ Sends a debug message which will be printed by a bluetooth receiver.  This messa
 ###beginSD
 void Data.beginSD(int <i>pin</i>)
 
-Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendSD).  The SD connection does not need to be stopped.
+Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendsd).  The SD connection does not need to be stopped.
