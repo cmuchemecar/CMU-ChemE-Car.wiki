@@ -45,4 +45,9 @@ Makes the serial console available for use at a specified baudrate <i>baud</i>. 
 ###beginTimer
 void Data.beginTimer()
 
-Starts the program's internal timer.  
+Starts the program's internal timer.  Subsequent calls to [Data.currentTime](#currentTime) are based on when this function is called.
+
+###currentTime
+float Data.currentTime()
+
+Returns the current time of the program's internal timer in seconds.  This value is time since [Data.beginTimer](#beginTimer) was called.
