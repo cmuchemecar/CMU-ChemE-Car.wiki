@@ -7,6 +7,9 @@
 * [Data.beginTimer](#beginTimer) - begin the program's internal timer.
 * [Data.currentTime](#currentTime) - get the current time of the program's internal timer.
 
+##Utility Functions
+* [Data.floatToString](#floatToString) - convert a float to a string.
+
 ###print
 * void Data.print()
 * void Data.print(String str)
