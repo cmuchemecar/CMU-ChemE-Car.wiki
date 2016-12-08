@@ -6,6 +6,12 @@
 * [Data.beginSerial](#beginSerial) - make the serial console available for i/o.
 * [Data.beginTimer](#beginTimer) - begin the program's internal timer.
 * [Data.currentTime](#currentTime) - get the current time of the program's internal timer.
+* [Data.timePrint](#timePrint) - print the current time to serial.
+* [Data.timePrintln] (#timePrintln) - print the current time to serial with a trailing newline.
+* [Data.startBluetooth] (#startBluetooth) - signal a bluetooth receiver to start recording data.
+* [Data.stopBluetooth] (#stopBluetooth) - signal a bluetooth receiver to stop recording data.
+* [Data.debugBluetooth] (#debugBluetooth) - send a debug message to be displayed by a bluetooth receiver.
+* [Data.beginSD] (#beginSD) - signal a connected SD card to begin recording data.
 
 ##Utility Functions
 * [Data.floatToString](#floatToString) - convert a float to a string.
@@ -24,9 +30,19 @@ Prints the supplied String, int, or float to the serial console.  If the value i
 * void Data.println(int <i>x</i>)
 * void Data.println(float <i>x</i>, int <i>dec</i>)
 
-Prints the supplied String, int, or float to the serial console with a trailing newline.  If the value is a float, a decimal precision <i>dec</i> must be supplied.  The default value for <i>dec</i> is 3.
+Prints the supplied String, int, or float to the serial console with a trailing newline.  If the value is a float, a decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
 ###freeze
 void Data.freeze()
 
 Freezes the program indefinitely.  The program will not rerun until the Arduino is reset.
+
+###beginSerial
+void Data.beginSerial(int <i>baud</i>)
+
+Makes the serial console available for use at a specified baudrate <i>baud</i>.  The default value for <i>baud</i> is 9600.
+
+###beginTimer
+void Data.beginTimer()
+
+Starts the program's internal timer.  
