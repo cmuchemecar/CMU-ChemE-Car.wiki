@@ -51,3 +51,19 @@ Starts the program's internal timer.  Subsequent calls to [Data.currentTime](#cu
 float Data.currentTime()
 
 Returns the current time of the program's internal timer in seconds.  This value is time since [Data.beginTimer](#beginTimer) was called.
+
+###timePrint
+void Data.timePrint(<i>dec</i>)
+
+Prints the current time in seconds to the serial console.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
+
+
+###timePrintln
+void Data.timePrintln(<i>dec</i>)
+
+Prints the current time in seconds to the serial console with a trailing newline.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
+
+###startBluetooth
+void Data.startBluetooth()
+
+Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth]
