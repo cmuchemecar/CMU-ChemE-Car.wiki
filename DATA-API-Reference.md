@@ -1,5 +1,29 @@
 ##General Functions
 
-* [Data.print](#print)
-
-#print
+* [Data.print](#print) - print to serial console.
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+###print
