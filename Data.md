@@ -63,7 +63,7 @@ void Data.timePrintln(<i>dec</i>)
 
 Prints the current time in seconds to the serial console with a trailing newline.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
-###startbluetooth
+###startBluetooth
 void Data.startBluetooth()
 
 Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopBluetooth) after all data for a single trial has been collected.
