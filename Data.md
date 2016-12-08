@@ -8,7 +8,7 @@
 * [Data.currentTime](#currentTime) - get the current time of the program's internal timer.
 * [Data.timePrint](#timePrint) - print the current time to serial.
 * [Data.timePrintln](#timePrintln) - print the current time to serial with a trailing newline.
-* [Data.startBluetooth](#startBluetooth) - signal a bluetooth receiver to start recording data.
+* [Data.startBluetooth](#startbluetooth) - signal a bluetooth receiver to start recording data.
 * [Data.stopBluetooth](#stopBluetooth) - signal a bluetooth receiver to stop recording data.
 * [Data.debugBluetooth](#debugBluetooth) - send a debug message to be displayed by a bluetooth receiver.
 * [Data.beginSD](#beginSD) - signal a connected SD card to begin recording data.
@@ -63,7 +63,7 @@ void Data.timePrintln(<i>dec</i>)
 
 Prints the current time in seconds to the serial console with a trailing newline.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
-###startBluetooth
+###startbluetooth
 void Data.startBluetooth()
 
 Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendBluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopBluetooth) after all data for a single trial has been collected.
