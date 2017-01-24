@@ -86,3 +86,9 @@ Sends a debug message which will be printed by a bluetooth receiver.  This messa
 void Data.beginSD(int <i>pin</i>)
 
 Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendsd).  The SD connection does not need to be stopped.
+
+
+###floatToString
+String Data.floatToString(float <i>x</i>, int <i>dec</i>)
+
+Converts a float to a string using a decimal precision <i>dec</i>.  The default value for <i>dec</i> is 3.
