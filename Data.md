@@ -1,4 +1,4 @@
-##General Functions
+## General Functions
 
 * [Data.print](#print) - print to serial console.
 * [Data.println](#println) - print to serial console with a trailing newline.
@@ -13,14 +13,14 @@
 * [Data.debugBluetooth](#debugbluetooth) - send a debug message to be displayed by a bluetooth receiver.
 * [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
-##Utility Functions
+## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
 * [Data.DataLine](#dataline) - return the standard formatted output for a sensor
 * [Data.MillisToSeconds](#millistoseconds) - convert milliseconds to seconds
 * [Data.SecondsToMillis](#secondstomillis) - convert seconds to milliseconds
 * [Data.Scale](#scale) - return a scaled voltage value based on a raw analog reading
 
-###print
+### print
 * void Data.print()
 * void Data.print(String <i>str</i>)
 * void Data.print(int <i>x</i>)
@@ -28,7 +28,7 @@
 
 Prints the supplied String, int, or float to the serial console.  If the value is a float, a decimal precision <i>dec</i> must be supplied.  The default value for <i>dec</i> is 3.
 
-###println
+### println
 * void Data.println()
 * void Data.println(String <i>str</i>)
 * void Data.println(int <i>x</i>)
@@ -36,59 +36,59 @@ Prints the supplied String, int, or float to the serial console.  If the value i
 
 Prints the supplied String, int, or float to the serial console with a trailing newline.  If the value is a float, a decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
-###freeze
+### freeze
 void Data.freeze()
 
 Freezes the program indefinitely.  The program will not rerun until the Arduino is reset.
 
-###beginSerial
+### beginSerial
 void Data.beginSerial(int <i>baud</i>)
 
 Makes the serial console available for use at a specified baudrate <i>baud</i>.  The default value for <i>baud</i> is 9600.
 
-###beginTimer
+### beginTimer
 void Data.beginTimer()
 
 Starts the program's internal timer.  Subsequent calls to [Data.currentTime](#currentTime) are based on when this function is called.
 
-###currentTime
+### currentTime
 float Data.currentTime()
 
 Returns the current time of the program's internal timer in seconds.  This value is time since [Data.beginTimer](#beginTimer) was called.
 
-###timePrint
+### timePrint
 void Data.timePrint(<i>dec</i>)
 
 Prints the current time in seconds to the serial console.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
 
-###timePrintln
+### timePrintln
 void Data.timePrintln(<i>dec</i>)
 
 Prints the current time in seconds to the serial console with a trailing newline.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
-###startBluetooth
+### startBluetooth
 void Data.startBluetooth()
 
 Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
 
-###stopBluetooth
+### stopBluetooth
 void Data.stopBluetooth()
 
 Signals a bluetooth receiver to stop collecting data.  This function must be called after all data for a single trial has been collected.
 
-###debugBluetooth
+### debugBluetooth
 void Data.debugBluetooth(String <i>str</i>)
 
 Sends a debug message which will be printed by a bluetooth receiver.  This message is not recorded as data.  
 
-###beginSD
+### beginSD
 void Data.beginSD(int <i>pin</i>)
 
 Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendsd).  The SD connection does not need to be stopped.
 
 
-###floatToString
+### floatToString
 String Data.floatToString(float <i>x</i>, int <i>dec</i>)
 
 Converts a float to a string using a decimal precision <i>dec</i>.  The default value for <i>dec</i> is 3.
