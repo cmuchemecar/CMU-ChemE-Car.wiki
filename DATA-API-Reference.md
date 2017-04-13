@@ -1,10 +1,10 @@
-##Main Class
+## Main Class
 * [Data](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data)
 
-##Timer
+## Timer
 * Timer
 
-##Sensors
+## Sensors
 * Sensor
 * VoltageSensor
 * TemperatureSensor
