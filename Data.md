@@ -13,6 +13,11 @@
 * [Data.debugBluetooth](#debugbluetooth) - send a debug message to be displayed by a bluetooth receiver.
 * [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
+## Data Transfer
+* [Data.display](#display)
+* [Data.sendBluetooth](#sendbluetooth)
+* [Data.sendSD](#sendsd)
+
 ## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
 * [Data.DataLine](#dataline) - return the standard formatted output for a sensor
@@ -87,6 +92,8 @@ void Data.beginSD(int <i>pin</i>)
 
 Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [Data.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#sendsd).  The SD connection does not need to be stopped.
 
+### display
+* void Data.display(Sensor <i>sensor</i>)
 
 ### floatToString
 String Data.floatToString(float <i>x</i>, int <i>dec</i>)
