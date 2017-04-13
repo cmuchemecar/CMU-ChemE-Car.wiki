@@ -2,8 +2,8 @@
 * [Data](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data)
 * Timer
 * Series
-* Measurement
 * Sensor
 * Actuator
+* Measurement
 
 ## Tutorials
