@@ -85,7 +85,7 @@ Sends a debug message which will be printed by a bluetooth receiver.  This messa
 ### beginSD
 void Data.beginSD(int <i>pin</i>)
 
-Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendsd).  The SD connection does not need to be stopped.
+Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [Data.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#sendsd).  The SD connection does not need to be stopped.
 
 
 ### floatToString
