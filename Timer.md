@@ -13,7 +13,7 @@ The Timer is an object which provides utilities for monitoring different periods
 ### timer
 Timer Data.timer()
 
-Returns a Timer.  The Timer begins as soon as it is initialized, but it can be reset at any time by using [<i>timer</i>.reset](#reset).
+Returns a Timer.  The Timer begins keeping time as soon as it is initialized, and it can be reset at any point by using [<i>timer</i>.reset](#reset).
 
 ### duration
 float <i>timer</i>.duration()
