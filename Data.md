@@ -135,7 +135,7 @@ unsigned long Data.secondsToMillis(float <i>s</i>)
 
 Converts seconds to milliseconds.
 
-### Scale
+### scale
 float Data.scale(float <i>value</i>, float <i>max</i>)
 
 Scales a provided raw analog value <i>value</i>, which is between 0 and 1023, linearly to a voltage between 0 and <i>max</i>.  The default value for <i>max</i> is 5 which represents the Arduino's maximum voltage, 5V.
