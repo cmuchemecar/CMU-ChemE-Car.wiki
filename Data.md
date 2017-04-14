@@ -20,10 +20,10 @@
 
 ## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
-* [Data.DataLine](#dataline) - return the standard formatted output for a Sensor, Actuator, or Measurement.
-* [Data.MillisToSeconds](#millistoseconds) - convert milliseconds to seconds.
-* [Data.SecondsToMillis](#secondstomillis) - convert seconds to milliseconds.
-* [Data.Scale](#scale) - return a scaled voltage value based on a raw analog reading.
+* [Data.dataLine](#dataline) - return the standard formatted output for a Sensor, Actuator, or Measurement.
+* [Data.millisToSeconds](#millistoseconds) - convert milliseconds to seconds.
+* [Data.secondsToMillis](#secondstomillis) - convert seconds to milliseconds.
+* [Data.scale](#scale) - return a scaled voltage value based on a raw analog reading.
 
 ### print
 * void Data.print()
