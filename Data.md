@@ -20,10 +20,10 @@
 
 ## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
-* [Data.DataLine](#dataline) - return the standard formatted output for a sensor
-* [Data.MillisToSeconds](#millistoseconds) - convert milliseconds to seconds
-* [Data.SecondsToMillis](#secondstomillis) - convert seconds to milliseconds
-* [Data.Scale](#scale) - return a scaled voltage value based on a raw analog reading
+* [Data.DataLine](#dataline) - return the standard formatted output for a sensor, actuator, or measurement.
+* [Data.MillisToSeconds](#millistoseconds) - convert milliseconds to seconds.
+* [Data.SecondsToMillis](#secondstomillis) - convert seconds to milliseconds.
+* [Data.Scale](#scale) - return a scaled voltage value based on a raw analog reading.
 
 ### print
 * void Data.print()
@@ -75,7 +75,7 @@ Prints the current time in seconds to the serial console with a trailing newline
 ### startBluetooth
 void Data.startBluetooth()
 
-Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [<i>sensor</i>.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
+Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [Data.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
 
 ### stopBluetooth
 void Data.stopBluetooth()
@@ -83,19 +83,45 @@ void Data.stopBluetooth()
 Signals a bluetooth receiver to stop collecting data.  This function must be called after all data for a single trial has been collected.
 
 ### debugBluetooth
-void Data.debugBluetooth(String <i>str</i>)
+* void Data.debugBluetooth(String <i>str</i>)
+* void Data.debugBluetooth(int <i>x</i>)
+* void Data.debugBluetooth(float <i>x</i>, int <i>dec</i>)
 
-Sends a debug message which will be printed by a bluetooth receiver.  This message is not recorded as data.  
+Sends the provided String, int, or float as a debug message which will be printed by a bluetooth receiver.  If the value is a float, a decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.  This message is not recorded as data.  The message must not contain a colon (:).
 
 ### beginSD
 void Data.beginSD(int <i>pin</i>)
 
-Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [Data.sendSD](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#sendsd).  The SD connection does not need to be stopped.
+Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [Data.sendSD](#sendsd).  The SD connection does not need to be stopped.
 
 ### display
-* void Data.display(Sensor <i>sensor</i>)
+* void Data.display(Sensor* <i>sensor</i>)
+* void Data.display(Actuator* <i>actuator</i>)
+* void Data.display(Measurement* <i>measurement</i>)
+
+Prints information about <i>sensor</i>, <i>actuator</i>, or <i>measurement</i> to the serial console.  The standard format for this data is "NAME: TIME, VALUE".  For a Sensor, the Sensor will be read and its current value and read time will be used.  For an Actuator or Measurement, the most recently updated value and update time will be used.  The type of data shown is the same as what is returned by each object's respective getValue function.
 
 ### floatToString
 String Data.floatToString(float <i>x</i>, int <i>dec</i>)
 
 Converts a float to a string using a decimal precision <i>dec</i>.  The default value for <i>dec</i> is 3.
+
+### dataLine
+String Data.dataLine(String <i>name</i>, String <i>time</i>, String <i>value</i>)
+
+Returns the standard representation of a data line, which is "NAME: TIME, VALUE", as a String.
+
+### millisToSeconds
+float Data.millisToSeconds(unsigned long <i>ms</i>)
+
+Converts milliseconds to seconds.
+
+### secondsToMillis
+unsigned long Data.secondsToMillis(float <i>s</i>)
+
+Converts seconds to milliseconds.
+
+### Scale
+float Data.scale(float <i>value</i>, float <i>max</i>)
+
+Scales a provided raw analog value <i>value</i>, which is between 0 and 1023, linearly to a voltage between 0 and <i>max</i>.  The default value for <i>max</i> is 5 which represents the Arduino's maximum voltage, 5V.
