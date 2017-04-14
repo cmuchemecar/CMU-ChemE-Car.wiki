@@ -4,9 +4,18 @@
 ## Timer
 * Timer
 
+## Series
+* Series
+
 ## Sensors
 * Sensor
 * VoltageSensor
 * TemperatureSensor
 * HallEffectSensor
+* WheelSensor
 * PhotoSensor
+* SwitchSensor
+
+## Actuators
+* Actuator
+* MotorActuator
