@@ -3,7 +3,14 @@
 * [Timer](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Timer)
 * [Series](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Series)
 * [Sensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Sensor)
+  * [VoltageSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/VoltageSensor)
+  * [TemperatureSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/TemperatureSensor)
+  * [HallEffectSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/HallEffectSensor)
+  * [WheelSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/WheelSensor)
+  * [PhotoSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/PhotoSensor)
+  * [SwitchSensor](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/SwitchSensor)
 * [Actuator](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Actuator)
+  * [MotorActuator](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/MotorActuator)
 * [Measurement](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Measurement)
 
 ## Tutorials
