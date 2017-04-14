@@ -1,4 +1,4 @@
-The Timer is an object which provides utilities for monitoring different periods of time in the Arduino's control loop setting.  In addition to the program's internal timer which is started by calling [Data.beginTimer](), any number of Timer objects may be created to keep track of different timings in the program.  Additionally, Timers may be associated to Sensors, Actuators, or Measurements in order to use a specific timing with their associated data.
+The Timer is an object which provides utilities for monitoring different periods of time in the Arduino's control loop setting.  In addition to the program's internal timer which is started by calling [Data.beginTimer](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#begintimer), any number of Timer objects may be created to keep track of different timings in the program.  Additionally, Timers may be associated to Sensors, Actuators, or Measurements in order to use a specific timing with their associated data.
 
 ## Constructor
 * [Data.timer](#timer)
