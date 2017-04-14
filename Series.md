@@ -2,7 +2,7 @@ The Series object is essentially a first-in first-out buffer and is meant to man
 
 ## Constructor
 
-[Data.series](#series)
+* [Data.series](#series)
 
 ## Series Functions
 
