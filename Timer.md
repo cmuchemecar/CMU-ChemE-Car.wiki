@@ -13,4 +13,29 @@ The Timer is an object which provides utilities for monitoring different periods
 ### timer
 Timer Data.timer()
 
-Returns a Timer
+Returns a Timer.  The Timer begins as soon as it is initialized, but it can be reset at any time by using [<i>timer</i>.reset](#reset).
+
+### duration
+float <i>timer</i>.duration()
+
+Returns the current time of <i>timer</i>.  This is the number of seconds since <i>timer</i> was initialized or reset.
+
+### reset
+void <i>timer</i>.reset()
+
+Resets <i>timer</i>.  <i>timer</i> will begin keeping time starting at zero after this function is called.
+
+### increment
+float <i>timer</i>.increment()
+
+Returns the current time of <i>timer</i>.  This is the number of seconds since <i>timer</i> was initialized or reset.  Then resets <i>timer</i>.
+
+### print
+void <i>timer</i>.print()
+
+Prints the current time of <i>timer</i> in seconds to the serial console.
+
+### println
+void <i>timer</i>.println()
+
+Prints the current time of <i>timer</i> in seconds to the serial console with a trailing newline.
