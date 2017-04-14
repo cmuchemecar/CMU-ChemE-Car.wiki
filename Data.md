@@ -14,9 +14,9 @@
 * [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
 ## Data Transfer
-* [Data.display](#display) - display information about a Sensor, Actuator, or Measurement on the serial console.
-* [Data.sendBluetooth](#sendbluetooth) - send information about a Sensor, Actuator, or Measurement to a bluetooth receiver.
-* [Data.sendSD](#sendsd) - send information about a Sensor, Actuator, or Measurement to an SD card.
+* [Data.display](#display) - display information about an object on the serial console.
+* [Data.sendBluetooth](#sendbluetooth) - send information about an object to a bluetooth receiver.
+* [Data.sendSD](#sendsd) - send information about an object to an SD card.
 
 ## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
