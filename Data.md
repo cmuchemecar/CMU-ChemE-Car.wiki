@@ -87,7 +87,7 @@ Signals a bluetooth receiver to stop collecting data.  This function must be cal
 * void Data.debugBluetooth(int <i>x</i>)
 * void Data.debugBluetooth(float <i>x</i>, int <i>dec</i>)
 
-Sends the provided String, int, or float as a debug message which will be printed by a bluetooth receiver.  If the value is a float, a decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.  This message is not recorded as data.  The message must not contain a colon (:).
+Sends the provided String, int, or float as a debug message which will be printed by a bluetooth receiver.  If the value is a float, a decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.  This message is not recorded as data.  The message must not contain a colon ":".
 
 ### beginSD
 void Data.beginSD(int <i>pin</i>)
