@@ -2,7 +2,7 @@
 * [Data](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data)
 
 ## Timer
-* Timer
+* [Timer](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Timer)
 
 ## Series
 * Series
