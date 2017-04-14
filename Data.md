@@ -59,7 +59,7 @@ Starts the program's internal timer.  Subsequent calls to [Data.currentTime](#cu
 ### currentTime
 float Data.currentTime()
 
-Returns the current time of the program's internal timer in seconds.  This value is time since [Data.beginTimer](#begintimer) was called.
+Returns the current time of the program's internal timer in seconds.  This value is the time since [Data.beginTimer](#begintimer) was called.
 
 ### timePrint
 void Data.timePrint(<i>dec</i>)
