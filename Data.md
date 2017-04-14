@@ -1,20 +1,20 @@
 ## General Functions
 
-* [Data.print](#print) - print to serial console.
-* [Data.println](#println) - print to serial console with a trailing newline.
+* [Data.print](#print) - print to the serial console.
+* [Data.println](#println) - print to the serial console with a trailing newline.
 * [Data.freeze](#freeze) - freeze the program until reset.
 * [Data.beginSerial](#beginserial) - make the serial console available for i/o.
 * [Data.beginTimer](#begintimer) - begin the program's internal timer.
 * [Data.currentTime](#currenttime) - get the current time of the program's internal timer.
-* [Data.timePrint](#timeprint) - print the current time to serial.
-* [Data.timePrintln](#timeprintln) - print the current time to serial with a trailing newline.
+* [Data.timePrint](#timeprint) - print the current time to the serial console.
+* [Data.timePrintln](#timeprintln) - print the current time to the serial console with a trailing newline.
 * [Data.startBluetooth](#startbluetooth) - signal a bluetooth receiver to start recording data.
 * [Data.stopBluetooth](#stopbluetooth) - signal a bluetooth receiver to stop recording data.
 * [Data.debugBluetooth](#debugbluetooth) - send a debug message to be displayed by a bluetooth receiver.
 * [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
 ## Data Transfer
-* [Data.display](#display) - display information about an object on the serial console.
+* [Data.display](#display) - display information about an object to the serial console.
 * [Data.sendBluetooth](#sendbluetooth) - send information about an object to a bluetooth receiver.
 * [Data.sendSD](#sendsd) - send information about an object to an SD card.
 
