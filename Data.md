@@ -14,13 +14,13 @@
 * [Data.beginSD](#beginsd) - signal a connected SD card to begin recording data.
 
 ## Data Transfer
-* [Data.display](#display)
-* [Data.sendBluetooth](#sendbluetooth)
-* [Data.sendSD](#sendsd)
+* [Data.display](#display) - display information about a Sensor, Actuator, or Measurement on the serial console.
+* [Data.sendBluetooth](#sendbluetooth) - send information about a Sensor, Actuator, or Measurement to a bluetooth receiver.
+* [Data.sendSD](#sendsd) - send information about a Sensor, Actuator, or Measurement to an SD card.
 
 ## Utility Functions
 * [Data.floatToString](#floattostring) - convert a float to a string.
-* [Data.DataLine](#dataline) - return the standard formatted output for a sensor, actuator, or measurement.
+* [Data.DataLine](#dataline) - return the standard formatted output for a Sensor, Actuator, or Measurement.
 * [Data.MillisToSeconds](#millistoseconds) - convert milliseconds to seconds.
 * [Data.SecondsToMillis](#secondstomillis) - convert seconds to milliseconds.
 * [Data.Scale](#scale) - return a scaled voltage value based on a raw analog reading.
@@ -75,7 +75,7 @@ Prints the current time in seconds to the serial console with a trailing newline
 ### startBluetooth
 void Data.startBluetooth()
 
-Signals a bluetooth receiver to start collecting data.  Multiple sensors' values can be sent using [Data.sendBluetooth](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Data#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
+Signals a bluetooth receiver to start collecting data.  Multiple values from Sensors, Actuators, or Measurements can be sent using [Data.sendBluetooth](#sendbluetooth).  The bluetooth connection must be stopped using [Data.stopBluetooth](#stopbluetooth) after all data for a single trial has been collected.
 
 ### stopBluetooth
 void Data.stopBluetooth()
@@ -92,14 +92,28 @@ Sends the provided String, int, or float as a debug message which will be printe
 ### beginSD
 void Data.beginSD(int <i>pin</i>)
 
-Signals a connected SD card to start collecting data.  Multiple sensors' values can be sent using [Data.sendSD](#sendsd).  The SD connection does not need to be stopped.
+Signals a connected SD card to start collecting data.  Multiple values from Sensors, Actuators, or Measurements can be sent using [Data.sendSD](#sendsd).  The SD connection does not need to be stopped.
 
 ### display
-* void Data.display(Sensor* <i>sensor</i>)
-* void Data.display(Actuator* <i>actuator</i>)
-* void Data.display(Measurement* <i>measurement</i>)
+* void Data.display(Sensor <i>sensor</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.display(Actuator <i>actuator</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.display(Measurement <i>measurement</i>, int <i>timeDec</i>, <i>valueDec</i>)
 
-Prints information about <i>sensor</i>, <i>actuator</i>, or <i>measurement</i> to the serial console.  The standard format for this data is "NAME: TIME, VALUE".  For a Sensor, the Sensor will be read and its current value and read time will be used.  For an Actuator or Measurement, the most recently updated value and update time will be used.  The type of data shown is the same as what is returned by each object's respective getValue function.
+Prints information about <i>sensor</i>, <i>actuator</i>, or <i>measurement</i> to the serial console.  The standard format for this data is "NAME: TIME, VALUE".  For a Sensor, the Sensor will be read and its current value and read time will be used.  For an Actuator or Measurement, the most recently updated value and update time will be used.  The type of data shown is the same as what is returned by each object's respective getValue function.  The decimal precision of the time and value may be specified by <i>timeDec</i> and <i>valueDec</i> respectively.  The default value for both <i>timeDec</i> and <i>valueDec</i> is 3.
+
+### sendBluetooth
+* void Data.sendBluetooth(Sensor <i>sensor</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.sendBluetooth(Actuator <i>actuator</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.sendBluetooth(Measurement <i>measurement</i>, int <i>timeDec</i>, <i>valueDec</i>)
+
+Sends information about <i>sensor</i>, <i>actuator</i>, or <i>measurement</i> to a bluetooth receiver.  The standard format for this data is "NAME: TIME, VALUE".  For a Sensor, the Sensor will be read and its current value and read time will be used.  For an Actuator or Measurement, the most recently updated value and update time will be used.  The type of data shown is the same as what is returned by each object's respective getValue function.  The decimal precision of the time and value may be specified by <i>timeDec</i> and <i>valueDec</i> respectively.  The default value for both <i>timeDec</i> and <i>valueDec</i> is 3.
+
+### sendSD
+* void Data.sendSD(Sensor <i>sensor</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.sendSD(Actuator <i>actuator</i>, int <i>timeDec</i>, <i>valueDec</i>)
+* void Data.sendSD(Measurement <i>measurement</i>, int <i>timeDec</i>, <i>valueDec</i>)
+
+Sends information about <i>sensor</i>, <i>actuator</i>, or <i>measurement</i> to an SD card.  The standard format for this data is "NAME: TIME, VALUE".  For a Sensor, the Sensor will be read and its current value and read time will be used.  For an Actuator or Measurement, the most recently updated value and update time will be used.  The type of data shown is the same as what is returned by each object's respective getValue function.  The decimal precision of the time and value may be specified by <i>timeDec</i> and <i>valueDec</i> respectively.  The default value for both <i>timeDec</i> and <i>valueDec</i> is 3.
 
 ### floatToString
 String Data.floatToString(float <i>x</i>, int <i>dec</i>)
