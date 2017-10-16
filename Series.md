@@ -8,16 +8,37 @@ The Series object is essentially a first-in first-out buffer and is meant to man
 
 * [<i>series</i>.update](#update) - add an element to <i>series</i>, removing the oldest element if <i>series</i> is full
 * [<i>series</i>.ready](#ready) - check whether all available elements in <i>series</i> have been set.
-* [<i>series</i>.get](#get) -
-* [<i>series</i>.sum](#sum) -
-* [<i>series</i>.average](#average) -
-* [<i>series</i>.change](#change) -
-* [<i>series</i>.averageChange](#averagechange) -
-* [<i>series</i>.reset](#reset) -
-* [<i>series</i>.print](#print) -
-* [<i>series</i>.println](#println) -
+* [<i>series</i>.get](#get) - get the value at a specific index of <i>series</i>.
+* [<i>series</i>.sum](#sum) - compute the sum of all or part of the values in <i>series</i>.
+* [<i>series</i>.average](#average) - compute the average of all or part of the value in <i>series</i>.
+* [<i>series</i>.change](#change) - compute the change between the two most recent values in <i>series</i>.
+* [<i>series</i>.averageChange](#averagechange) - compute the change between the averages of two groups of values in <i>series</i>.
+* [<i>series</i>.reset](#reset) - clear all values in <i>series</i> by setting them to 0.
+* [<i>series</i>.print](#print) - print all the values of <i>series</i> to the serial console.
+* [<i>series</i>.println](#println) - print all the values of <i>series</i> to the serial console with a trailing newline.
 
 ### series
 Series Data.series(int <i>size</i>)
 
 Returns a Series with <i>size</i> element spaces available.  Elements are initialized to 0.
+
+### update
+
+
+### ready
+
+### get
+
+### sum
+
+### average
+
+### change
+
+### averagechange
+
+### reset
+
+### print
+
+### println
