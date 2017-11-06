@@ -62,13 +62,13 @@ float Data.currentTime()
 Returns the current time of the program's internal timer in seconds.  This value is the time since [Data.beginTimer](#begintimer) was called.
 
 ### timePrint
-void Data.timePrint(<i>dec</i>)
+void Data.timePrint(int <i>dec</i>)
 
 Prints the current time in seconds to the serial console.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
 
 ### timePrintln
-void Data.timePrintln(<i>dec</i>)
+void Data.timePrintln(int <i>dec</i>)
 
 Prints the current time in seconds to the serial console with a trailing newline.  A decimal precision <i>dec</i> can be supplied.  The default value for <i>dec</i> is 3.
 
