@@ -16,17 +16,17 @@ Sensor Data.sensor(String <i>name</i>, byte <i>pin</i>, [Timer](https://github.c
 
 Returns a Sensor.  <i>name</i> is the name for the unique sensor and <i>pin</i> is the pin to be used as an input pin from the Arduino.  <i>timer</i> can be optionally supplied and is used for associating timestamps with the data values.  If <i>timer</i> is not supplied, a universal Timer which is used throughout the program will be used.
 
-### readvalue
+### readValue
 float <i>sensor</i>.readValue()
 
 Returns the sensor value based on the specific sensor with specific units.  For the parent Sensor class, this returns a scaled value of the analog reading between 0V and 5V.  The units are in volts (V).
 
-### readanalog
+### readAnalog
 int <i>sensor</i>.readAnalog()
 
 Returns the raw analog value based on the Arduino implementation of an analog read.
 
-### readdigital
+### readDigital
 int <i>sensor</i>.readDigital()
 
 Returns the raw digital value based on the Arduino implementation of a digital read.
