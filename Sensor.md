@@ -41,8 +41,8 @@ void <i>sensor</i>.print()
 
 Prints the sensor value to the serial console.
 
-### reset
-void <i>sensor</i>.reset()
+### println
+void <i>sensor</i>.println()
 
 Prints the sensor value to the serial console with a trailing newline.
 
