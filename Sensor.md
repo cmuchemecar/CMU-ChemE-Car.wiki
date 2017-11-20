@@ -4,7 +4,7 @@ The Sensor is the parent class for all specific sensors, meaning that each senso
 * [Data.sensor](#sensor)
 
 ## Sensor Functions
-* [<i>sensor</i>.readValue](#duration) - return the sensor value based on the sensor type.
+* [<i>sensor</i>.readValue](#readvalue) - return the sensor value based on the sensor type.
 * [<i>sensor</i>.readAnalog](#readanalog) - return the raw analog value of the pin.
 * [<i>sensor</i>.readDigital](#readdigital) - return the raw digital value of the pin.
 * [<i>sensor</i>.reset](#reset) - reset the sensor.
