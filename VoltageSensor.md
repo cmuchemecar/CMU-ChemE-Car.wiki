@@ -1,4 +1,4 @@
-The Voltage sensor is based on a voltage divider which scales the voltage to a value readable to the Arduino.
+The Voltage sensor is based on a voltage divider which scales the input voltage to a value readable to the Arduino.
 
 ## Constructor
 * [Data.voltageSensor](#voltagesensor)
