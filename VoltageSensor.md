@@ -14,5 +14,5 @@ Returns a VoltageSensor.  <i>name</i> is the name for the unique sensor and <i>p
 ### readValue
 float <i>voltagesensor</i>.readValue()
 
-Returns the total input voltage from high to low in volts (V).
+Returns the total input voltage from low to high in volts (V).
 
