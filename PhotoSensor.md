@@ -4,7 +4,7 @@ The Photo sensor is based on a photoresistor and a voltage divider in which the 
 * [Data.photoSensor](#photosensor)
 
 ## PhotoSensor Functions
-* [<i>photosensor</i>.readValue](#readvalue) - return the sensor resistance in Ohms (\Omega).
+* [<i>photosensor</i>.readValue](#readvalue) - return the sensor resistance in Ohms ($\Omega$).
 
 ### voltageSensor
 VoltageSensor Data.voltageSensor(String <i>name</i>, byte <i>pin</i>, [Timer](https://github.com/cmuchemecar/CMU-ChemE-Car/wiki/Timer) <i>timer</i>, float <i>R1</i>, float <i>R2</i>)
