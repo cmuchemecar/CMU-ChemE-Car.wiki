@@ -5,7 +5,7 @@ The Switch sensor is an interface for any 2-state mechanical switch or electrica
 
 ## SwitchSensor Functions
 * [<i>switchsensor</i>.readValue](#readvalue) - return the state of the switch, 1.0 for on and 0.0 for off.
-* [<i>switchsensor</i>.on](#on) - returns whether the switch is on.
+* [<i>switchsensor</i>.on](#on) - return whether the switch is on.
 * [<i>switchsensor</i>.waitForOn](#waitforon) - wait until the switch is turned on.
 * [<i>switchsensor</i>.waitForOff](#waitforoff) - wait until the switch is turned off.
 
