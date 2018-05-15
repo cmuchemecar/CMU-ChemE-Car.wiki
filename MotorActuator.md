@@ -19,12 +19,12 @@ float <i>motoractuator</i>.readValue()
 Returns the state of the motor. 1.0 indicates that the motor is on, and 0.0 indicates that the motor is off.
 
 ### start
-float <i>motoractuator</i>.start()
+void <i>motoractuator</i>.start()
 
 Start the actuator.  If an external load of appropriate strength is connected, the motor will spin.
 
 ### stop
-float <i>motoractuator</i>.stop()
+void <i>motoractuator</i>.stop()
 
 Stop the actuator.  The motor will stop spinning.
 
