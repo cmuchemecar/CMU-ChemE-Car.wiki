@@ -8,7 +8,7 @@ The Measurement class is meant as an interface analogous to [Sensor](https://git
 * [<i>measurement</i>.update](#update) - update the measurement value using the function <i>measureValue</i>.
 * [<i>measurement</i>.updated](#updated) - return whether <i>measurement</i> has ever been updated.
 * [<i>measurement</i>.reset](#reset) - reset the measurement.
-* [<i>measurement</i>.print](#print) - print the measurementvalue to the serial console.
+* [<i>measurement</i>.print](#print) - print the measurement value to the serial console.
 * [<i>measurement</i>.println](#println) - print the measurement value to the serial console with a trailing newline.
 
 ### measurement
